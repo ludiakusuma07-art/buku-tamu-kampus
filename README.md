@@ -50,5 +50,5 @@ Hasil pengujian menunjukkan bahwa validasi berjalan sesuai ketentuan. Data yang 
 - `README.md` – Dokumentasi proyek.
 
 ## Link Proyek
-- GitHub: (Isi link repository GitHub)
+- GitHub: https://github.com/ludiakusuma07-art/buku-tamu-kampus
 - Video Demonstrasi: (Isi link video setelah diunggah)
