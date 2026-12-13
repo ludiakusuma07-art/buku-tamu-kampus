@@ -51,4 +51,4 @@ Hasil pengujian menunjukkan bahwa validasi berjalan sesuai ketentuan. Data yang 
 
 ## Link Proyek
 - GitHub: https://github.com/ludiakusuma07-art/buku-tamu-kampus
-- Video Demonstrasi: (https://youtu.be/ZjkMujpiWOQ si=EkdR6NFhH2CAYPq7)
+- Video Demonstrasi: (https://youtu.be/ZjkMujpiWOQ?si=EkdR6NFhH2CAYPq7)
